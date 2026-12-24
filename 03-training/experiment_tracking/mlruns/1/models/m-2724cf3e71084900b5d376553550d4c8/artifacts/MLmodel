@@ -1,0 +1,22 @@
+artifact_path: /workspaces/mlops-camp/03-training/experiment_tracking/mlruns/1/models/m-2724cf3e71084900b5d376553550d4c8/artifacts
+flavors:
+  python_function:
+    data: model.xgb
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.xgboost
+    python_version: 3.9.25
+  xgboost:
+    code: null
+    data: model.xgb
+    model_class: xgboost.core.Booster
+    model_format: xgb
+    xgb_version: 2.1.4
+mlflow_version: 3.1.4
+model_id: m-2724cf3e71084900b5d376553550d4c8
+model_size_bytes: 1515757
+model_uuid: m-2724cf3e71084900b5d376553550d4c8
+prompts: null
+run_id: c9a8f0b24bcd459f999b7f286c0f44c9
+utc_time_created: '2026-12-24 17:14:37.629653'
